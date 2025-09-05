@@ -37,6 +37,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2c0ca5a2-5836-4a7e-aa2d-b13da50152c3"
+      }
+    },
+    "owner": "minwoo-two"
   }
 }
